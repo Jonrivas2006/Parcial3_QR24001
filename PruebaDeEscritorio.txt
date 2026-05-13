@@ -1,0 +1,29 @@
+Inserción de [10, 20, 30, 5, 2, 25]
+
+10 -> raiz
+20 -> a la derecha de 10
+30 -> derecha de 20 
+rotación izquierda sobre 20
+raiz = 20
+     20
+    /  \
+   10  30
+ 
+
+5 -> izquierda de 10
+2 -> izquierda de 5
+rotación derecha sobre 10
+
+     20
+    /  \
+   5   30
+  / \
+ 2  10
+
+25 -> izquierda de 30
+
+     20
+    /  \
+   5   30
+  / \   /
+ 2  10 25
